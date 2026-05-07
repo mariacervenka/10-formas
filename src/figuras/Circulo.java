@@ -2,7 +2,7 @@ package figuras;
 
 import auxiliar.Ponto;
 
-public class Circulo {
+public class Circulo extends Forma {
 
     private double raio;
     private Ponto ponto;
